@@ -57,22 +57,45 @@
 ---
 
 
-# 🔥 GitHub Streak
+---
 
-<div align="center">
+# 🚀 Featured Projects
 
-<img src="https://streak-stats.demolab.com?user=Shorya11&theme=tokyonight&hide_border=true"/>
+### 📄 AI Resume Builder
+An AI-powered resume builder that helps users create ATS-friendly resumes with intelligent content generation and a modern user interface.
 
-</div>
+**Tech Stack:** React • Node.js • Express.js • MongoDB • REST APIs
+
+**Status:** 🚧 In Progress
 
 ---
 
-🚀 Currently Working On
+### 🌿 PhytoScope
+An AI-based plant disease detection system using YOLOv8 and computer vision techniques to identify diseases from leaf images.
 
-- 🤖 CyberShield AI
-- 🌿 Plant Disease Detection using YOLOv8
-- 📄 AI Resume Builder
+**Tech Stack:** Python • YOLOv8 • OpenCV • Machine Learning
 
+**Status:** ✅ Completed
+
+---
+
+### ☢️ RadSafe
+A web-based Industrial Radiation Safety Management System for monitoring radiation exposure, managing compliance, and improving workplace safety.
+
+**Tech Stack:** React • JavaScript • Node.js • MongoDB
+
+**Status:** ✅ Completed
+
+---
+
+### 🛡️ CyberShield AI
+An AI-powered behavioral anomaly detection platform for identifying fraudulent banking transactions, mule accounts, and suspicious activities.
+
+**Tech Stack:** Python • Machine Learning • React • PostgreSQL
+
+**Status:** 🚧 Ongoing (PSBs CyberShield Hackathon 2026)
+
+---
 🎯 2026 Goals
 
 - Crack a Product-Based Company
