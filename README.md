@@ -2,9 +2,9 @@
 
 # Hi 👋, I'm Shorya Dixit
 
-### 🚀 AI • Backend • Full Stack Developer
+### 🚀 Backend Developer | AI & Machine Learning Enthusiast
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=700&lines=Final+Year+CSE+Student;Backend+Developer;AI+%26+Machine+Learning+Enthusiast;Building+Projects+Every+Day+🚀" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=700&lines=Final+Year+CSE+Student;Backend+Developer;AI+%26+Machine+Learning+Enthusiast;Full+Stack+Developer;Always+Learning+New+Things+🚀"/>
 
 </div>
 
@@ -12,93 +12,179 @@
 
 # 💫 About Me
 
-🎓 Final Year Computer Science Engineering Student at **VIT Bhopal University**
+🎓 Final Year Computer Science Engineering student at **VIT Bhopal University**
 
-💻 Passionate about building scalable backend systems, AI-powered applications, and full-stack web projects.
+💻 Passionate about building scalable backend systems, AI-powered applications, and full-stack web solutions.
+
+🌱 Currently learning Backend Engineering, Cloud Computing, System Design, and Artificial Intelligence while building practical projects.
+
+---
 
 # 🛠️ Tech Stack
 
 ### 💻 Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=java,python,cpp,c,js,ts" />
+<img src="https://skillicons.dev/icons?i=java,python,cpp,c,js"/>
 </p>
 
 ### 🎨 Frontend
 
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,react,tailwind,vite" />
+<img src="https://skillicons.dev/icons?i=html,css,react,tailwind,vite"/>
 </p>
 
 ### ⚙️ Backend
 
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi" />
+<img src="https://skillicons.dev/icons?i=nodejs,express"/>
 </p>
 
 ### 🗄️ Database
 
 <p>
-<img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql" />
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql"/>
 </p>
 
 ### 🤖 AI / ML
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,opencv" />
+<img src="https://skillicons.dev/icons?i=python,opencv"/>
+</p>
+
+<p>
+
+**Also worked with:** YOLOv8 • Machine Learning
+
 </p>
 
 ### ☁️ Cloud & Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=aws,docker,git,github,linux,postman,vscode" />
+<img src="https://skillicons.dev/icons?i=aws,docker,git,github,linux,postman,vscode"/>
 </p>
-
----
-
 
 ---
 
 # 🚀 Featured Projects
 
+<table>
+<tr>
+
+<td width="50%">
+
 ### 📄 AI Resume Builder
-An AI-powered resume builder that helps users create ATS-friendly resumes with intelligent content generation and a modern user interface.
 
-**Tech Stack:** React • Node.js • Express.js • MongoDB • REST APIs
+AI-powered resume builder with ATS-friendly resume generation and a modern user experience.
 
-**Status:** 🚧 In Progress
+**Tech Stack**
 
----
+`React` `Node.js` `Express.js` `MongoDB`
+
+🚧 **In Progress**
+
+</td>
+
+<td width="50%">
 
 ### 🌿 PhytoScope
-An AI-based plant disease detection system using YOLOv8 and computer vision techniques to identify diseases from leaf images.
 
-**Tech Stack:** Python • YOLOv8 • OpenCV • Machine Learning
+AI-powered plant disease detection using YOLOv8 and Computer Vision.
 
-**Status:** ✅ Completed
+**Tech Stack**
 
----
+`Python` `YOLOv8` `OpenCV`
+
+✅ **Completed**
+
+</td>
+
+</tr>
+
+<tr>
+
+<td width="50%">
 
 ### ☢️ RadSafe
-A web-based Industrial Radiation Safety Management System for monitoring radiation exposure, managing compliance, and improving workplace safety.
 
-**Tech Stack:** React • JavaScript • Node.js • MongoDB
+Industrial Radiation Safety Management System for monitoring radiation exposure and workplace safety.
 
-**Status:** ✅ Completed
+**Tech Stack**
 
----
+`React` `Node.js` `MongoDB`
+
+✅ **Completed**
+
+</td>
+
+<td width="50%">
 
 ### 🛡️ CyberShield AI
-An AI-powered behavioral anomaly detection platform for identifying fraudulent banking transactions, mule accounts, and suspicious activities.
 
-**Tech Stack:** Python • Machine Learning • React • PostgreSQL
+Behavioral anomaly detection platform for banking fraud and suspicious transaction detection.
 
-**Status:** 🚧 Ongoing (PSBs CyberShield Hackathon 2026)
+**Tech Stack**
+
+`Python` `Machine Learning` `React` `PostgreSQL`
+
+🚧 **Ongoing**
+
+</td>
+
+</tr>
+
+</table>
 
 ---
-🎯 2026 Goals
 
-- Crack a Product-Based Company
-- Contribute to Open Source
-- Build Real-World AI Projects
-- Solve 300+ LeetCode Problems
+# 🎯 Current Focus
+
+- 🛡 Building **CyberShield AI** for the PSBs CyberShield Hackathon
+- 🤖 Exploring AI & Machine Learning applications
+- ⚙️ Strengthening Backend Development
+- ☁️ Learning AWS & System Design
+- 💼 Preparing for Software Engineering roles
+
+---
+
+# 🏆 Certifications
+
+- ☁️ Microsoft Azure DP-900
+- 🤖 NPTEL Machine Learning
+- 💻 Java Programming
+- 🌐 MERN Stack Development
+
+---
+# 🌐 Connect With Me
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/shorya-dixit-6b98b2291/" target="_blank">
+<img src="https://skillicons.dev/icons?i=linkedin" width="48" />
+</a>
+&nbsp;&nbsp;&nbsp;
+<a href="mailto:shoryamollydixit28@gmail.com">
+<img src="https://skillicons.dev/icons?i=gmail" width="48" />
+</a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/Shorya11">
+<img src="https://skillicons.dev/icons?i=github" width="48" />
+</a>
+
+<br><br>
+
+**Shorya Dixit** • 🇮🇳 India
+
+Backend Developer • AI & Machine Learning Enthusiast
+
+</div>
+
+---
+
+<div align="center">
+
+### 💡 Building intelligent software, one project at a time.
+
+*Keep Learning • Keep Building • Keep Growing* 🚀
+
+</div>
