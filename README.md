@@ -2,7 +2,7 @@
 
 # Hi 👋, I'm Shorya Dixit
 
-### 🚀 Backend Developer | AI & Machine Learning Enthusiast
+### 🚀 Full-Stack Developer | Applied AI & Machine Learning 
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=700&lines=Final+Year+CSE+Student;Backend+Developer;AI+%26+Machine+Learning+Enthusiast;Full+Stack+Developer;Always+Learning+New+Things+🚀"/>
 
